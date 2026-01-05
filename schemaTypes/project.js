@@ -54,6 +54,8 @@ export default {
           'Frontend Web Application',
           'Robot',
           'Mobile Application',
+          'Machine Learning',
+          'Image Processing',
         ],
       },
     },
